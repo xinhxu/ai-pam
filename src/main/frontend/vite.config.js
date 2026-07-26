@@ -19,7 +19,7 @@ export default defineConfig({
     }
   },
   build: {
-    outDir: resolve(__dirname, '../../resources/static'),
+    outDir: resolve(__dirname, '../resources/static'),
     emptyOutDir: true
   }
 })

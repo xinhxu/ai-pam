@@ -1,0 +1,1 @@
+import{a as t}from"./index-BcW9pYnJ.js";const i={getLatest(){return t.get("/reviews/latest")},get(e){return t.get(`/reviews/${e}`)},list(){return t.get("/reviews")},generate(){return t.post("/reviews/generate")}},g=(e,s)=>{const r=e.__vccOpts||e;for(const[a,n]of s)r[a]=n;return r};export{g as _,i as r};
