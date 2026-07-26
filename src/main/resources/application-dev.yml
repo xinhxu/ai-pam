@@ -1,6 +1,6 @@
 spring:
   datasource:
-    url: jdbc:h2:file:./data/ai_pam;AUTO_SERVER=TRUE
+    url: jdbc:h2:file:~/.ai-pam/data;AUTO_SERVER=TRUE
     username: sa
     password:
     driver-class-name: org.h2.Driver
