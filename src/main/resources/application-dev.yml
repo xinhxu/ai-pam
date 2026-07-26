@@ -1,6 +1,6 @@
 spring:
   datasource:
-    url: jdbc:h2:mem:ai_pam;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    url: jdbc:h2:file:./data/ai_pam;AUTO_SERVER=TRUE
     username: sa
     password:
     driver-class-name: org.h2.Driver
