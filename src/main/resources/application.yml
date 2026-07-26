@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: ai-pam
+  datasource:
+    url: jdbc:mysql://localhost:3306/ai_pam?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=utf-8
+    username: root
+    password: ${MYSQL_PASSWORD:root}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    open-in-view: false
+  jackson:
+    date-format: yyyy-MM-dd
+    time-zone: Asia/Shanghai
+    default-property-inclusion: non_null
+
+server:
+  port: 8080
+
+app:
+  yahoo-finance:
+    base-url: https://query1.finance.yahoo.com/v8/finance
+  claude:
+    api-key: ${CLAUDE_API_KEY:}
+    model: claude-sonnet-5
+    max-tokens: 4096
+  backfill-days: 30
+
+logging:
+  level:
+    com.aipam: DEBUG
