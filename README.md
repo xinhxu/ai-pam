@@ -98,10 +98,11 @@ ai-pam/
 | 方法 | 路径 | 说明 |
 |------|------|------|
 | GET | `/api/holdings` | 获取所有持仓 |
+| GET | `/api/holdings/{id}` | 获取单个持仓 |
 | POST | `/api/holdings` | 新增持仓 |
 | PUT | `/api/holdings/{id}` | 更新持仓 |
 | DELETE | `/api/holdings/{id}` | 删除持仓 |
-| GET | `/api/holdings/{id}/market-data` | 获取持仓市场数据 |
-| POST | `/api/review/generate` | 生成 AI 持仓回顾 |
-| GET | `/api/review/history` | 获取分析历史 |
-| GET | `/api/market-data/indices` | 获取大盘指数数据 |
+| GET | `/api/reviews` | 获取分析历史 |
+| GET | `/api/reviews/latest` | 获取最新分析报告 |
+| GET | `/api/reviews/{id}` | 获取单个分析报告 |
+| POST | `/api/reviews/generate` | 生成 AI 持仓回顾 |
